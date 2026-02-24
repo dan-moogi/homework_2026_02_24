@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EleFolio - Product Designer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Mobile Menu Overlay -->
+<div class="mobile-menu" id="mobileMenu">
+    <span class="mobile-close" id="menuClose">&times;</span>
+    <a href="#about" class="menu-link">About Me</a>
+    <a href="#services" class="menu-link">Services</a>
+    <a href="#projects" class="menu-link">Projects</a>
+    <a href="#contact" class="menu-link">Contact</a>
+</div>
+
+<!-- Navigation -->
+<nav>
+    <a href="#" class="logo">
+        <div class="logo-icon">
+            <div class="logo-dot1"></div>
+            <div class="logo-dot2"></div>
+        </div>
+        ele<strong>Folio</strong>
+    </a>
+    <ul class="nav-links">
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero" id="about">
+    <div class="hero-left fade-up">
+        <div class="section-label">
+            <span>Product Designer</span>
+        </div>
+        <h1>Markus Räikkönen</h1>
+        <p class="hero-sub">
+            I am a freelance product designer.<br>
+            <a href="#contact">Let's work together.</a>
+        </p>
+        <div class="hero-btns">
+            <a href="#contact" class="btn-primary">Contact Me</a>
+            <a href="#" class="btn-outline">Download CV</a>
+        </div>
+    </div>
+
+    <!-- Dot decoration -->
+    <div class="dot-grid" id="dotGrid"></div>
+
+    <div class="hero-right fade-up" style="transition-delay: 0.15s">
+        <div class="hero-img-block">
+            <img src="스크린샷 2026-02-24 205134.png" class="hero-person-img" alt="Product Designer">
+        </div>
+
+        <!-- Decorative circles -->
+        <div class="deco-circles">
+            <div class="dc dc-ring"></div>
+            <div class="dc dc-pink"></div>
+            <div class="dc dc-orange"></div>
+        </div>
+        <div class="deco-tri"></div>
+    </div>
+</section>
+
+<!-- ── SERVICES + ABOUT ── -->
+<section class="about-section" id="services">
+    <!-- Service Cards -->
+    <div class="services-grid">
+        <div class="svc-card fade-up">
+            <div class="svc-icon">
+                <!-- User Research: person + magnifying glass -->
+                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="11" cy="8" r="4"/>
+                    <path d="M4 25 C4 19 7 16 11 16"/>
+                    <circle cx="21" cy="20" r="6"/>
+                    <line x1="25.5" y1="24.5" x2="29" y2="28"/>
+                    <circle cx="17" cy="9" r="1.4" fill="var(--dark)" stroke="none"/>
+                    <circle cx="19.5" cy="12.5" r="1.4" fill="var(--dark)" stroke="none"/>
+                </svg>
+            </div>
+            <p>User Research</p>
+        </div>
+        <div class="svc-card fade-up" style="transition-delay: 0.1s">
+            <div class="svc-icon">
+                <!-- Visual Design: bezier / pen tool -->
+                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <line x1="3" y1="27" x2="29" y2="27"/>
+                    <rect x="5" y="24" width="6" height="6" rx="1.5"/>
+                    <rect x="21" y="24" width="6" height="6" rx="1.5"/>
+                    <circle cx="16" cy="7" r="3"/>
+                    <line x1="8" y1="27" x2="16" y2="10"/>
+                    <line x1="24" y1="27" x2="16" y2="10"/>
+                </svg>
+            </div>
+            <p>Visual Design</p>
+        </div>
+        <div class="svc-card fade-up" style="transition-delay: 0.2s">
+            <div class="svc-icon">
+                <!-- User Testing: person on card + checkmark badge -->
+                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="3" y="4" width="18" height="22" rx="3"/>
+                    <circle cx="12" cy="11" r="3"/>
+                    <path d="M6 22 C6 18 8.5 16 12 16 C15.5 16 18 18 18 22"/>
+                    <circle cx="22" cy="23" r="7" fill="var(--bg)"/>
+                    <path d="M18.5 23 L21 25.5 L26 20"/>
+                </svg>
+            </div>
+            <p>User Testing</p>
+        </div>
+        <div class="svc-card fade-up" style="transition-delay: 0.3s">
+            <div class="svc-icon">
+                <!-- Prototyping: 2×2 app grid -->
+                <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="3"  y="3"  width="11" height="11" rx="2.5"/>
+                    <rect x="18" y="3"  width="11" height="11" rx="2.5"/>
+                    <rect x="3"  y="18" width="11" height="11" rx="2.5"/>
+                    <rect x="18" y="18" width="11" height="11" rx="2.5"/>
+                </svg>
+            </div>
+            <p>Prototyping</p>
+        </div>
+        <!-- Connector lines -->
+        <div class="svc-connector-h"></div>
+        <div class="svc-connector-v"></div>
+    </div>
+
+    <!-- About Right -->
+    <div class="about-right fade-up" style="transition-delay: 0.1s">
+        <div class="section-label">
+            <span>About Me</span>
+        </div>
+        <h2>Better design,<br>better experiences</h2>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
+        <div class="about-btns">
+            <a href="#contact" class="btn-primary">Contact Me</a>
+            <a href="#" class="btn-outline">Download CV</a>
+        </div>
+    </div>
+</section>
+
+<!-- ── STATS ── -->
+<section class="stats-section">
+    <div class="section-center fade-up">
+        <div class="lbl">My Numbers</div>
+        <h2>Experience &amp; Achievements</h2>
+    </div>
+    <div class="stats-grid">
+        <div class="stat-card fade-up">
+            <div class="stat-num" data-target="5">0</div>
+            <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat-card fade-up" style="transition-delay: 0.1s">
+            <div class="stat-num" data-target="120">0</div>
+            <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-card fade-up" style="transition-delay: 0.2s">
+            <div class="stat-num" data-target="48">0</div>
+            <div class="stat-label">Happy Clients</div>
+        </div>
+        <div class="stat-card fade-up" style="transition-delay: 0.3s">
+            <div class="stat-num" data-target="12">0</div>
+            <div class="stat-label">Awards Won</div>
+        </div>
+    </div>
+</section>
+
+<!-- ── PROJECTS ── -->
+<section class="projects-section" id="projects">
+    <div class="section-center fade-up">
+        <div class="lbl">Portfolio</div>
+        <h2>Recent Projects</h2>
+    </div>
+    <div class="projects-grid">
+        <div class="proj-card fade-up">
+            <div class="proj-thumb" style="background: linear-gradient(135deg, #667eea, #764ba2)">
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                    <rect x="8" y="14" width="48" height="36" rx="6" fill="rgba(255,255,255,0.25)"/>
+                    <circle cx="32" cy="32" r="11" fill="rgba(255,255,255,0.55)"/>
+                    <circle cx="32" cy="32" r="6"  fill="rgba(255,255,255,0.8)"/>
+                </svg>
+            </div>
+            <div class="proj-info">
+                <h3>E-Commerce App Design</h3>
+                <p>Full UI/UX redesign for a modern shopping experience</p>
+                <span class="tag">UI/UX Design</span>
+            </div>
+        </div>
+        <div class="proj-card fade-up" style="transition-delay: 0.1s">
+            <div class="proj-thumb" style="background: linear-gradient(135deg, #f093fb, #f5576c)">
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                    <circle cx="32" cy="26" r="13" fill="rgba(255,255,255,0.35)"/>
+                    <path d="M14 52 C14 38 22 32 32 32 C42 32 50 38 50 52Z" fill="rgba(255,255,255,0.4)"/>
+                </svg>
+            </div>
+            <div class="proj-info">
+                <h3>Health &amp; Fitness Dashboard</h3>
+                <p>Data visualization dashboard for fitness tracking</p>
+                <span class="tag">Dashboard</span>
+            </div>
+        </div>
+        <div class="proj-card fade-up" style="transition-delay: 0.2s">
+            <div class="proj-thumb" style="background: linear-gradient(135deg, #4facfe, #00f2fe)">
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                    <rect x="6"  y="6"  width="22" height="22" rx="5" fill="rgba(255,255,255,0.4)"/>
+                    <rect x="36" y="6"  width="22" height="22" rx="5" fill="rgba(255,255,255,0.3)"/>
+                    <rect x="6"  y="36" width="22" height="22" rx="5" fill="rgba(255,255,255,0.3)"/>
+                    <rect x="36" y="36" width="22" height="22" rx="5" fill="rgba(255,255,255,0.4)"/>
+                </svg>
+            </div>
+            <div class="proj-info">
+                <h3>Mobile Banking UI Kit</h3>
+                <p>Complete design system for a fintech application</p>
+                <span class="tag">Design System</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section class="contact-section" id="contact">
+    <div class="section-label" style="justify-content: center; margin-bottom: 14px">
+        <span>Get In Touch</span>
+    </div>
+    <h2>Let's Work Together</h2>
+    <p>Have a project in mind? I'd love to hear about it.</p>
+    <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+            <input type="text"  placeholder="Your Name"  required>
+            <input type="email" placeholder="Your Email" required>
+        </div>
+        <input type="text" placeholder="Subject">
+        <textarea placeholder="Your Message" required></textarea>
+        <div class="form-submit-wrap">
+            <button type="submit" class="btn-primary" id="submitBtn" style="padding: 14px 44px">
+                Send Message
+            </button>
+        </div>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 EleFolio. Crafted with passion.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
